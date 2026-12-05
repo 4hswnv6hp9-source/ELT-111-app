@@ -1,56 +1,30 @@
 # ELT-111 Classroom App
 
-A modern classroom web application for Uzbekistan Millat Umidi University's **ELT-111** course. It brings courses, schedules, assignments, announcements, resources, attendance, quizzes, and learner progress into one organized workspace.
+A responsive starter classroom dashboard for Uzbekistan Millat Umidi University's ELT-111 English course. The current version is a front-end demo with sample course data; it does not yet include authentication, a database, or real student records.
 
-## Features
+## What works now
 
-- **Course dashboard** — overview of lessons, deadlines, announcements, and progress
-- **Schedule** — lesson calendar with room, meeting-link, and time information
-- **Assignments** — instructions, file submissions, due dates, and grading status
-- **Announcements** — timely updates from instructors to students
-- **Learning resources** — lectures, PDFs, handouts, slides, and external links
-- **Attendance** — session check-in and attendance history
-- **Quizzes** — timed or untimed assessments with instant feedback
-- **Gradebook** — assignment scores and overall progress
-- **Student profiles** — class and personal learning information
-- **Discussion** — questions and threaded course conversations
-- **Notifications** — reminders for lessons, submissions, and feedback
-- **Responsive interface** — accessible on desktop, tablet, and mobile
+- Dashboard with course summary, progress, announcements, and upcoming classes
+- Schedule view with sample weekly lessons
+- Assignments view with filters and a local "Mark submitted" interaction
+- Responsive layout with mobile navigation
+- Accessible labels and keyboard focus styles
 
-## Suggested pages
-
-- Home / student dashboard
-- Course overview
-- Schedule and calendar
-- Announcements
-- Lessons and learning materials
-- Assignments
-- Quiz center
-- Attendance
-- Gradebook
-- Classmates
-- Profile and settings
+All displayed dates, course metrics, assignments, and student information are illustrative demo content. The assignment interaction only changes local browser state and is not saved to a server.
 
 ## Technology
 
-The implementation may evolve, but this project is planned to use:
+- Next.js App Router and React
+- TypeScript
+- Tailwind CSS (with custom responsive component styles)
+- Lucide icons
 
-- React or Next.js for the web interface
-- TypeScript for safer application code
-- Tailwind CSS for responsive styling
-- Node.js for the backend
-- PostgreSQL or MongoDB for data storage
-- GitHub Actions for automated checks and deployment
-
-## Getting started
-
-### Prerequisites
+## Requirements
 
 - Node.js 20 or newer
-- npm or pnpm
-- Git
+- npm
 
-### Installation
+## Run locally
 
 ```bash
 git clone https://github.com/4hswnv6hp9-source/ELT-111-app.git
@@ -59,50 +33,29 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in a browser.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Environment variables
+Useful checks:
 
-Create a `.env.local` file and add configuration such:
-
-```env
-DATABASE_URL=your_database_connection_string
-AUTH_SECRET=your_authentication_secret
-NEXT_PUBLIC_APP_NAME=ELT-111 Classroom
+```bash
+npm run typecheck
+npm run build
 ```
-
-Never commit real secrets or credentials.
 
 ## Project structure
 
 ```text
-ELT-111-app/
-├── app/              # Application pages and layouts
-├── components/       # Reusable interface components
-├── lib/              # Shared utilities and services
-├── public/           # Static assets
-├── tests/            # Unit and integration tests
-└── README.md
+app/
+  globals.css   Responsive styles
+  layout.tsx    Root layout and page metadata
+  page.tsx      Dashboard, schedule, and assignment demo
 ```
 
-## Development workflow
+## Next steps
 
-1. Create a branch for a feature or fix.
-2. Write focused, readable code.
-3. Run linting and tests.
-4. Open a pull request describing the change.
-5. Request review before merging.
+1. Replace demo content with instructor-managed course data.
+2. Add secure authentication and role-based access.
+3. Connect a database and persist assignment submissions.
+4. Add tests, accessibility checks, and deployment configuration.
 
-## Contributing
-
-Contributions are welcome. Before submitting changes:
-
-- Keep the interface accessible and mobile-friendly
-- Respect student privacy and data protection
-- Add tests for meaningful behavior
-- Update documentation when features change
-- Avoid committing credentials or private university data
-
-## License
-
-MIT License. See `LICENSE` for details.
+Do not add real student data or secrets to this public demo repository.
